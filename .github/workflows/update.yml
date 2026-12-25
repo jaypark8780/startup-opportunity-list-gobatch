@@ -1,0 +1,28 @@
+name: update-list
+on:
+  schedule:
+    - cron: "17 22 * * *"   # 07:17 KST, after the site's morning update
+    - cron: "17 12 * * *"   # just after the previous day has ended in every time zone
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update-list
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: node update.mjs
+      - name: Save the new list
+        run: |
+          git add README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update list $(date -u +%F)"
+          git push
