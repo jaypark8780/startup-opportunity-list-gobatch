@@ -1,6 +1,6 @@
 # Startup Opportunity List by goBatch.net
 
-Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 198 listed right now.
+Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 197 listed right now.
 
 Last update: Dec 26, 2026 (UTC)
 
@@ -9,7 +9,7 @@ Last update: Dec 26, 2026 (UTC)
 | [Accelerators and programs](#accelerators-and-programs) | Accelerators, incubators and founder fellowships | 65 |
 | [Grants](#grants) | Public and private funding for startups | 50 |
 | [Startup competitions](#startup-competitions) | Pitch contests and startup challenges | 16 |
-| [Hackathons](#hackathons) | Online and in person | 58 |
+| [Hackathons](#hackathons) | Online and in person | 57 |
 | [Conferences](#conferences) | Startup and tech conferences, by event day | 6 |
 | [Exhibitions](#exhibitions) | Trade shows with startup areas, by event day | 2 |
 
@@ -17,7 +17,6 @@ Pick a name to open its page on goBatch.net, with the details and the official l
 
 ### Closing this week
 
-- [SLAY HACKS](https://gobatch.net/listings/420), Dec 25, 2026
 - [GenHacks](https://gobatch.net/listings/381), Dec 26, 2026
 - [2026 Pre-Startup Package INU Academy](https://gobatch.net/listings/774), Dec 27, 2026
 - [2027 Seoul Impact Track System Startup Competition](https://gobatch.net/listings/807), Dec 27, 2026
@@ -212,7 +211,6 @@ Online and in person. [See them on goBatch.net](https://gobatch.net/hackathons).
 | Name | Apply by | Where | What it is |
 | --- | --- | --- | --- |
 | [Ultimate AI Game Hackathon](https://gobatch.net/listings/640) | Nov 27, 2026 – Jan 31, 2027 | Online | Build your own game inspired by GTA VI. |
-| [SLAY HACKS](https://gobatch.net/listings/420) | Dec 25, 2026 | Online | Join SLAY HACKS with a prize pool of $4,500. |
 | [GenHacks](https://gobatch.net/listings/381) | Dec 26, 2026 | Online | The greatest virtual hackathon you have ever seen. |
 | [ForgeHacks December 2026](https://gobatch.net/listings/671) | Dec 27, 2026 | Online | Join ForgeHacks with a prize pool of $33,001. |
 | [Global FinTech Innovation Challenge 2026](https://gobatch.net/listings/683) | Dec 27, 2026 | Online | Build innovative financial technology solutions. |
