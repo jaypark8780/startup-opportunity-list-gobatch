@@ -1,13 +1,13 @@
 # Startup Opportunity List by goBatch.net
 
-Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 230 listed right now.
+Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 226 listed right now.
 
 Last update: Dec 29, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
-| [Accelerators and programs](#accelerators-and-programs) | Accelerators, incubators and founder fellowships | 82 |
-| [Grants](#grants) | Public and private funding for startups | 53 |
+| [Accelerators and programs](#accelerators-and-programs) | Accelerators, incubators and founder fellowships | 81 |
+| [Grants](#grants) | Public and private funding for startups | 50 |
 | [Startup competitions](#startup-competitions) | Pitch contests and startup challenges | 20 |
 | [Hackathons](#hackathons) | Online and in person | 61 |
 | [Conferences](#conferences) | Startup and tech conferences, by event day | 8 |
@@ -17,10 +17,6 @@ Pick a name to open its page on goBatch.net, with the details and the official l
 
 ### Closing this week
 
-- [2027 Global Accelerating (GMEP)](https://gobatch.net/listings/812), Dec 28, 2026
-- [2027 Global Accelerating (GMEP) Support Project](https://gobatch.net/listings/600), Dec 28, 2026
-- [2027 Youth Growth Support Cafe Initial Startup Team Recruitment](https://gobatch.net/listings/804), Dec 28, 2026
-- [Formwork Labs 2027](https://gobatch.net/listings/817), Dec 28, 2026
 - [2026 Startup Incubator Center](https://gobatch.net/listings/797), Dec 29, 2026
 - [2027 Startup Project](https://gobatch.net/listings/747), Dec 29, 2026
 - [2027 Super Gap Startup Project](https://gobatch.net/listings/771), Dec 29, 2026
@@ -70,7 +66,6 @@ Accelerators, incubators and founder fellowships. [See them on goBatch.net](http
 | [Global Tech Venture Center Recruitment](https://gobatch.net/listings/686) | Dec 1–31, 2026 | South Korea | Recruitment for startups at the Global Tech Venture Center. | – |
 | [Halla University Startup Incubator](https://gobatch.net/listings/688) | Dec 1–31, 2026 | South Korea | Recruitment for new startups at Halla University Incubator. | – |
 | [K-Startup Grand Challenge Phase 3](https://gobatch.net/listings/418) | Dec 1, 2026 – Jun 30, 2027 | South Korea | Final phase for 20 teams focusing on scaling. | – |
-| [Formwork Labs 2027](https://gobatch.net/listings/817) | Dec 28, 2026 | USA | Program for early-stage construction technology startups, covering customer discovery, product validation and… | – |
 | [2026 Startup Incubator Center](https://gobatch.net/listings/797) | Dec 29, 2026 | South Korea | Recruitment for new startups in the incubation center. | – |
 | [Startup Incubation Center (Dongguk University)](https://gobatch.net/listings/750) | Dec 29, 2026 | Seoul, South Korea | Recruitment announcement for new resident startups. | – |
 | [Dongjak-gu Cheongseok Startup Support Center](https://gobatch.net/listings/848) | Dec 30, 2026 | South Korea | Recruitment for shared office startups. | – |
@@ -155,9 +150,6 @@ Public and private funding for startups. [See them on goBatch.net](https://gobat
 
 | Name | Apply by | Where | What it is |
 | --- | --- | --- | --- |
-| [2027 Global Accelerating (GMEP)](https://gobatch.net/listings/812) | Dec 28, 2026 | South Korea | Recruitment for the organizing body of the GMEP. |
-| [2027 Global Accelerating (GMEP) Support Project](https://gobatch.net/listings/600) | Dec 28, 2026 | Seoul, South Korea | Support for global acceleration programs. |
-| [2027 Youth Growth Support Cafe Initial Startup Team Recruitment](https://gobatch.net/listings/804) | Dec 28, 2026 | South Korea | Recruitment for initial startup teams at the cafe. |
 | [2027 Startup Project](https://gobatch.net/listings/747) | Dec 29, 2026 | Seoul, South Korea | Recruitment announcement for private verification track. |
 | [2027 Super Gap Startup Project](https://gobatch.net/listings/771) | Dec 29, 2026 | South Korea | Private verification track for startups. |
 | [2026 Startup Korea Special Visa](https://gobatch.net/listings/513) | Dec 30, 2026 | Seoul, South Korea | Application for recommendations for special visa. |
