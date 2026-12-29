@@ -2,7 +2,7 @@
 
 Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 230 listed right now.
 
-Last update: Dec 28, 2026 (UTC)
+Last update: Dec 29, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
@@ -58,6 +58,7 @@ Pick a name to open its page on goBatch.net, with the details and the official l
 - [Hello Tomorrow Challenge](https://gobatch.net/listings/268), Jan 4, 2027
 - [MIT Climate & Energy Prize 2026-2027](https://gobatch.net/listings/821), Jan 4, 2027
 - [W.A. de Vigier Award 2027](https://gobatch.net/listings/820), Jan 4, 2027
+- [D.CAMP Batch Batch 10](https://gobatch.net/listings/684), Jan 5, 2027
 
 ## Accelerators and programs
 
