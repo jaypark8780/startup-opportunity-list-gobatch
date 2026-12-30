@@ -1,15 +1,15 @@
 # Startup Opportunity List by goBatch.net
 
-Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 203 listed right now.
+Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 201 listed right now.
 
 Last update: Dec 30, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
 | [Accelerators and programs](#accelerators-and-programs) | Accelerators, incubators and founder fellowships | 72 |
-| [Grants](#grants) | Public and private funding for startups | 37 |
+| [Grants](#grants) | Public and private funding for startups | 36 |
 | [Startup competitions](#startup-competitions) | Pitch contests and startup challenges | 20 |
-| [Hackathons](#hackathons) | Online and in person | 61 |
+| [Hackathons](#hackathons) | Online and in person | 60 |
 | [Conferences](#conferences) | Startup and tech conferences, by event day | 7 |
 | [Exhibitions](#exhibitions) | Trade shows with startup areas, by event day | 2 |
 
@@ -17,9 +17,6 @@ Pick a name to open its page on goBatch.net, with the details and the official l
 
 ### Closing this week
 
-- [2027 Super-Gap Startup Project: Corporate Recommendation Track](https://gobatch.net/listings/771), Dec 29, 2026
-- [ConstructEd 2026](https://gobatch.net/listings/713), Dec 29, 2026
-- [Dongguk University Startup Incubator](https://gobatch.net/listings/750), Dec 29, 2026
 - [1st Korea-Jordan Technology Convergence Forum (UJTCF 2027)](https://gobatch.net/listings/847), Dec 30, 2026
 - [Dongjak-gu Cheongseok Startup Support Center](https://gobatch.net/listings/848), Dec 30, 2026
 - [2026 Smart Manufacturing Startup Factory](https://gobatch.net/listings/627), Dec 31, 2026
@@ -56,9 +53,8 @@ Accelerators, incubators and founder fellowships. [See them on goBatch.net](http
 | --- | --- | --- | --- | --- |
 | [K-Startup Grand Challenge Phase 2](https://gobatch.net/listings/417) | Sep 1–Dec 31, 2026 | South Korea | Phase 2 for 40 teams to access legal and market services. | – |
 | [K-Startup Grand Challenge Phase 3](https://gobatch.net/listings/418) | Dec 1, 2026 – Jun 30, 2027 | South Korea | Final phase for 20 teams focusing on scaling. | – |
-| [Dongguk University Startup Incubator](https://gobatch.net/listings/750) | Dec 29, 2026 | Seoul, South Korea | Incubator space, mentoring, CEO training and university R&D links for prospective founders and startups up to… | – |
 | [Dongjak-gu Cheongseok Startup Support Center](https://gobatch.net/listings/848) | Dec 30, 2026 | Seoul, South Korea | Shared office space run by Dongjak-gu for aspiring founders and companies up to 7 years old. Selected teams… | – |
-| [2026 Smart Manufacturing Startup Factory](https://gobatch.net/listings/627) | Dec 31, 2026 | South Korea | Additional recruitment for startups in the factory. | – |
+| [2026 Smart Manufacturing Startup Factory](https://gobatch.net/listings/627) | Dec 31, 2026 | South Korea | Additional recruitment for startups in the Smart Manufacturing Factory. | – |
 | [2027 Changwon Solo Business Support Center](https://gobatch.net/listings/796) | Dec 31, 2026 | Changwon, South Korea | Office space, furniture and free use of training and meeting rooms for prospective founders and tech startups… | – |
 | [Alaska Healthcare Innovation Accelerator 2027](https://gobatch.net/listings/818) | Dec 31, 2026 | Alaska, USA | No-fee program from the Alaska SBDC and partners that helps Alaska's healthcare innovators turn ideas into… | No fee |
 | [Chungbuk National University Global Tech Venture Center](https://gobatch.net/listings/660) | Dec 31, 2026 | Cheongju, South Korea | Incubator space, mentoring and access to university business support for startups up to 7 years old and… | – |
@@ -67,10 +63,10 @@ Accelerators, incubators and founder fellowships. [See them on goBatch.net](http
 | [Primer Batch 30](https://gobatch.net/listings/794) | Dec 31, 2026 | Seoul, South Korea | Korea's longest-running seed accelerator (PrimerClub). Batch 30 recruits founders and idea-stage teams… | KRW 100M at KRW 1B post-money (Track 1); creator track negotiated individually |
 | [Seoul Startup Growth Center 2027](https://gobatch.net/listings/769) | Dec 31, 2026 | Seoul, South Korea | Technology support, acceleration and global expansion programs for tech startups under 7 years old. Faculty… | – |
 | [US Women in Tech Accelerator 2027](https://gobatch.net/listings/762) | Jan 1, 2027 | Online | Supporting women founders developing solutions for economic mobility. | – |
-| [2027 Startup Town (STARTUPTOWN) 3rd Recruitment](https://gobatch.net/listings/800) | Jan 3, 2027 | South Korea | Recruiting startups for the 3rd batch. | – |
+| [2027 Startup Town (STARTUPTOWN) 3rd Recruitment](https://gobatch.net/listings/800) | Jan 3, 2027 | South Korea | Recruitment for the 3rd cohort of Startup Town. | – |
 | [Entrepreneurs First Bangalore Winter 2027](https://gobatch.net/listings/822) | Jan 4, 2027 | Bangalore, India | Full-time, in-person program for individuals who want to start a company, with or without a cofounder or… | – |
-| [D.CAMP Batch Batch 10](https://gobatch.net/listings/684) | Jan 5, 2027 | Seoul, South Korea | A 12-month scale-up program for startups preparing for their next leap. | Up to 2 billion KRW direct investment |
-| [2027 Startup Center](https://gobatch.net/listings/781) | Jan 6, 2027 | South Korea | Recruitment for new startups in Anyang. | – |
+| [D.CAMP Batch Batch 10](https://gobatch.net/listings/684) | Jan 5, 2027 | Seoul, South Korea | A 12-month scale-up program for startups preparing for growth. | Up to $1.5M for equity |
+| [2027 Startup Center](https://gobatch.net/listings/781) | Jan 6, 2027 | South Korea | Recruitment for new startups in AnYang. | – |
 | [Dirigo Labs Accelerator 2027](https://gobatch.net/listings/6) | Jan 8, 2027 | Waterville, USA | Maine-based accelerator for scalable startups, pairing founders with mentors, investor readiness support, and… | – |
 | [Entrepreneurs First London Spring 2027](https://gobatch.net/listings/825) | Jan 10, 2027 | London, UK | Full-time, in-person program for individuals who want to start a company, with or without a cofounder or… | – |
 | [From Start to Table 2027](https://gobatch.net/listings/827) | Jan 10, 2027 | Lisbon, Portugal | Unicorn Factory Lisboa acceleration program for agritech and food technology startups, run with Turismo de… | – |
@@ -78,7 +74,7 @@ Accelerators, incubators and founder fellowships. [See them on goBatch.net](http
 | [Luminate NY Cohort 10](https://gobatch.net/listings/828) | Jan 11, 2027 | Rochester, USA | Six-month accelerator and investment fund for incorporated startups working in optics, photonics, imaging or… | &#36;100K at program start; a chance at &#36;1M in follow-on funding |
 | [SEED SPOT Impact Accelerator January 2027](https://gobatch.net/listings/830) | Jan 11, 2027 | Online | Eight-week virtual program for impact ventures, for-profit or nonprofit, that have launched and have early… | No equity, no program fees |
 | [2027 Seogwipo Startup Bay Recruitment](https://gobatch.net/listings/853) | Jan 13, 2027 | Seogwipo, South Korea | Additional 9th-batch call for up to 3 teams at Seogwipo Startup Bay in Jeju. Open to aspiring founders and… | Free office space |
-| [Gwangju Youth Startup Support Center](https://gobatch.net/listings/814) | Jan 13, 2027 | South Korea | Recruiting startups for the 21st batch. | – |
+| [Gwangju Youth Startup Support Center](https://gobatch.net/listings/814) | Jan 13, 2027 | South Korea | Recruitment for startups at the Gwangju Youth Startup Support Center. | – |
 | [Accelerate Cambridge Spring 2027](https://gobatch.net/listings/832) | Jan 15, 2027 | Cambridge, UK | Startup accelerator at Cambridge Judge Business School that supports new ventures coming out of the… | – |
 | [Google for Startups Accelerator: Sovereign AI Europe & Israel 2027](https://gobatch.net/listings/831) | Jan 15, 2027 | Europe & Israel | 15-week hybrid accelerator for late-seed to post-Series A startups headquartered in Europe or Israel,… | – |
 | [SE Ventures Accelerator Cohort 3](https://gobatch.net/listings/755) | Jan 15, 2027 | USA | 12-week, mostly virtual accelerator from Schneider Electric's venture arm for pre-seed energy and industrial… | – |
@@ -86,6 +82,7 @@ Accelerators, incubators and founder fellowships. [See them on goBatch.net](http
 | [LACI Incubation Program Cohort 14](https://gobatch.net/listings/834) | Jan 19, 2027 | Los Angeles, USA | Two-year program for cleantech startups in clean energy, zero-emissions transportation and smart, sustainable… | – |
 | [Collide Catalyst Winter 2027](https://gobatch.net/listings/756) | Jan 22, 2027 | New York, USA | Eight-week program for idea-stage AI founders by NYC VC firm Collide Capital, running February 16 to April… | – |
 | [Tampa Bay Wave CyberTech\|X Accelerator 2027](https://gobatch.net/listings/835) | Jan 22, 2027 | Tampa, USA | Accelerator for early-stage cybersecurity startups, with investor introductions, mentors and corporate… | Zero equity |
+| [Global Accelerating Program (GMEP)](https://gobatch.net/listings/857) | Jan 26, 2027 | South Korea | A program for global startup acceleration. | – |
 | [Alliance ALL20 2027](https://gobatch.net/listings/757) | Jan 27, 2027 | New York, USA | Ten-week in-person accelerator in New York starting May 10, 2027. Early admission closes January 27; regular… | – |
 | [NAR REACH US Residential 2027](https://gobatch.net/listings/836) | Jan 31, 2027 | USA | Growth program by Second Century Ventures for technology companies serving US residential real estate. Runs… | – |
 | [World Economic Forum Technology Pioneers 2027](https://gobatch.net/listings/407) | Jan 31, 2027 | Global | World Economic Forum program selecting 100 innovative early-stage startups worldwide to engage with global… | Two-year community membership; no equity |
@@ -94,7 +91,7 @@ Accelerators, incubators and founder fellowships. [See them on goBatch.net](http
 | [Antler February 2027](https://gobatch.net/listings/285) | Starts Feb 8, 2027 | Brisbane, Australia | Starts on February 8, 2027. | – |
 | [Antler February 2027](https://gobatch.net/listings/286) | Starts Feb 8, 2027 | Sydney, Australia | Cohort starts on February 8, 2027. | – |
 | [Antler February 2027](https://gobatch.net/listings/287) | Starts Feb 8, 2027 | Melbourne, Australia | Cohort starts on February 8, 2027. | – |
-| [Y Combinator Spring 2027](https://gobatch.net/listings/726) | Feb 22, 2027 | San Francisco, USA | Applications are open for the Spring 2027 Batch. | $500K for 7% |
+| [Y Combinator Spring 2027](https://gobatch.net/listings/726) | Feb 22, 2027 | San Francisco, USA | Applications are open for the Spring 2027 Batch funding cycle. | $500K for 7% |
 | [Electrify Nevada Accelerator Spring 2027](https://gobatch.net/listings/838) | Feb 28, 2027 | Reno and Las Vegas, USA | Seven-week hybrid gener8tor program for startups in advanced energy, critical minerals, battery materials and… | No cost, no equity |
 | [Antler](https://gobatch.net/listings/356) | Starts Mar 1, 2027 | Nigeria | Cohort starts on March 1, 2027. | – |
 | [Antler](https://gobatch.net/listings/734) | Starts Mar 1, 2027 | Berlin, Germany | Cohort starts in March 2027. | – |
@@ -133,20 +130,19 @@ Public and private funding for startups. [See them on goBatch.net](https://gobat
 
 | Name | Apply by | Where | What it is |
 | --- | --- | --- | --- |
-| [2027 Super-Gap Startup Project: Corporate Recommendation Track](https://gobatch.net/listings/771) | Dec 29, 2026 | South Korea | Call for large and mid-sized companies, in or outside Korea, that want the right to recommend startups for… |
 | [2026 TIPS Startup Support Plan](https://gobatch.net/listings/512) | Dec 31, 2026 | South Korea | TIPS R&D support for startups with investment and a recommendation from a TIPS operator, plus Deep Tech TIPS… |
 | [2027 Startup Innovation Space](https://gobatch.net/listings/775) | Jan 3, 2027 | South Korea | Recruitment for new startups in the innovation space. |
-| [2027 Manufacturing Startup Activation Support Project](https://gobatch.net/listings/799) | Jan 13, 2027 | South Korea | Recruitment announcement for the 2027 Manufacturing Startup Activation Support Project. |
+| [2027 Manufacturing Startup Activation Support Project](https://gobatch.net/listings/799) | Jan 13, 2027 | South Korea | Support for manufacturing startups. |
 | [2027 Everyone's Startup Project](https://gobatch.net/listings/846) | Jan 14, 2027 | South Korea | Call for mentoring institutions, not individual startups. Public bodies, universities and private… |
-| [2027 Youth Food Store Startup Recruitment](https://gobatch.net/listings/806) | Jan 18, 2027 | Seoul, South Korea | Recruitment for youth entrepreneurs for the 2027 Youth Food Store. |
+| [2027 Youth Food Store Startup Recruitment](https://gobatch.net/listings/806) | Jan 18, 2027 | Seoul, South Korea | Recruitment for youth entrepreneurs in the food sector. |
 | [Addressing Supply Chain Issues for Low SWaP-C Lunar Compatible Transceivers](https://gobatch.net/listings/745) | Jan 20, 2027 | USA | Funding opportunity for lunar transceiver technology. |
 | [Advancing Photovoltaic Technologies that Address Supply Chain Challenges](https://gobatch.net/listings/741) | Jan 20, 2027 | USA | Funding opportunity for photovoltaic technology innovations. |
 | [Bacterial Pathogen Origin Determination via Direct Methylome Sequencing](https://gobatch.net/listings/737) | Jan 20, 2027 | USA | Funding opportunity for bacterial pathogen research. |
 | [Direct Detection and Differentiation of Prion Protein Isoforms](https://gobatch.net/listings/736) | Jan 20, 2027 | USA | Funding opportunity for prion protein research. |
-| [Domestic Production of Cured Phenolic (Novoloid) Fibers](https://gobatch.net/listings/743) | Jan 20, 2027 | USA | Funding opportunity for phenolic fiber production. |
+| [Domestic Production of Cured Phenolic (Novoloid) Fibers](https://gobatch.net/listings/743) | Jan 20, 2027 | USA | Funding opportunity for advanced fiber production. |
 | [EIC Accelerator Challenges](https://gobatch.net/listings/423) | Jan 20, 2027 | Online | Funding for projects matching predefined topics with a budget of EUR 150 million. |
 | [EIC Accelerator Challenges](https://gobatch.net/listings/531) | Jan 20, 2027 | Belgium | Funding for projects matching predefined topics with a budget of EUR 150 million. |
-| [EIC Accelerator Open](https://gobatch.net/listings/424) | Jan 20, 2027 | Online | Open for proposals in any field of technology with a budget of EUR 428 million. |
+| [EIC Accelerator Open](https://gobatch.net/listings/424) | Jan 20, 2027 | Online | Open for proposals in any technology field with a budget of EUR 428 million. |
 | [ENABLE - Foundational Capabilities](https://gobatch.net/listings/742) | Jan 20, 2027 | USA | Funding opportunity for foundational capabilities development. |
 | [Gas Generators for Hypersonic Inflatable Aerodynamic Decelerators (HIADs)](https://gobatch.net/listings/740) | Jan 20, 2027 | USA | Funding opportunity for hypersonic technology development. |
 | [Human Digital Twins Verification System](https://gobatch.net/listings/738) | Jan 20, 2027 | USA | Funding opportunity for digital twin technology. |
@@ -154,7 +150,7 @@ Public and private funding for startups. [See them on goBatch.net](https://gobat
 | [Permeable Additive Manufacturing](https://gobatch.net/listings/739) | Jan 20, 2027 | USA | Funding opportunity for aerospace manufacturing innovations. |
 | [ADOPT Grant: Round 11](https://gobatch.net/listings/662) | Feb 3, 2027 | UK | Funding for on-farm trial and demonstration projects. |
 | [Engineering Biology Infrastructure Scale-Up Fund: Phase 1 Design](https://gobatch.net/listings/643) | Feb 3, 2027 | UK | Funding for Phase 1 of the Engineering Biology Infrastructure Programme. |
-| [Engineering Biology Value Chain Growth Fund: Pilot](https://gobatch.net/listings/753) | Feb 17, 2027 | UK | Support for UK registered businesses in engineering biology. |
+| [Engineering Biology Value Chain Growth Fund: Pilot](https://gobatch.net/listings/753) | Feb 17, 2027 | UK | Support for high potential engineering biology businesses. |
 | [EIC Accelerator Challenges](https://gobatch.net/listings/533) | Mar 17, 2027 | Belgium | Funding for projects matching predefined topics with a budget of EUR 150 million. |
 | [EIC Accelerator Open](https://gobatch.net/listings/534) | Mar 17, 2027 | Belgium | Open to proposals in any field of technology with a budget of EUR 428 million. |
 | [Commercialising Knowledge Assets Fund (CKAF)](https://gobatch.net/listings/777) | Apr 27, 2027 | UK | Grants from £50,000 to £250,000 for public sector knowledge assets. |
@@ -162,7 +158,7 @@ Public and private funding for startups. [See them on goBatch.net](https://gobat
 | [EIC Accelerator Open](https://gobatch.net/listings/536) | Sep 1, 2027 | Belgium | Open to proposals in any field of technology with a budget of EUR 428 million. |
 | [EIC Accelerator Open](https://gobatch.net/listings/532) | Nov 4, 2027 | Belgium | Open for proposals in any technology field with a budget of EUR 428 million. |
 | [2027 Korea Government Startup Support Programs](https://gobatch.net/listings/805) | Dec 31, 2027 | South Korea | Combined announcement of 2027 startup support programs run by Korea's central ministries and local… |
-| [Special Naturalization Recommendation for Outstanding Talent](https://gobatch.net/listings/612) | Dec 31, 2027 | Online | Application for recommendations for special naturalization. |
+| [Special Naturalization Recommendation for Outstanding Talent](https://gobatch.net/listings/612) | Dec 31, 2027 | Online | Announcement for applications for special naturalization recommendations. |
 | [Startup Korea Special Visa](https://gobatch.net/listings/591) | Dec 31, 2027 | South Korea | Rolling applications for a Ministry of SMEs and Startups recommendation letter for the Startup Korea Special… |
 | [EIC Accelerator 2026](https://gobatch.net/listings/11) | Rolling | EU | European Innovation Council funding for startups and SMEs developing breakthrough innovations with high… |
 | [Innovate UK Funding Competitions 2026](https://gobatch.net/listings/13) | Rolling | UK | Innovate UK publishes competitive grant calls for UK companies developing innovative products, processes, and… |
@@ -205,20 +201,19 @@ Online and in person. [See them on goBatch.net](https://gobatch.net/hackathons).
 | Name | Apply by | Where | What it is |
 | --- | --- | --- | --- |
 | [Ultimate AI Game Hackathon](https://gobatch.net/listings/640) | Nov 27, 2026 – Jan 31, 2027 | Online | Build your own game inspired by GTA VI. |
-| [ConstructEd 2026](https://gobatch.net/listings/713) | Dec 29, 2026 | Online | Join ConstructEd 2026 to innovate in education technology. |
 | [CSAI RESEARCH \| WINTER 26](https://gobatch.net/listings/714) | Dec 31, 2026 | Online | Develop professional-grade academic research. |
 | [HackTheFashion Global'26](https://gobatch.net/listings/694) | Dec 31, 2026 | Online | Build what fashion needs next. |
-| [Zyrelyx Global AI Hackathon](https://gobatch.net/listings/606) | Dec 31, 2026 | Online | Participate in the Zyrelyx Global AI Hackathon to showcase your AI skills. |
+| [Zyrelyx Global AI Hackathon](https://gobatch.net/listings/606) | Dec 31, 2026 | Online | Join the Zyrelyx Global AI Hackathon with a prize of $14,375. |
 | [Codeathon '27](https://gobatch.net/listings/695) | Jan 6, 2027 | Online | Ideas are sparks. Innovation is the fire. |
 | [AI in Finance: Investing & Financial Decisions](https://gobatch.net/listings/696) | Jan 10, 2027 | Online | Build AI for smarter financial decisions. |
 | [checkpoint 1 — games for good](https://gobatch.net/listings/382) | Jan 10, 2027 | Online | Build games that do good in the world. |
 | [NYSE Wired Physical AI Hackathon](https://gobatch.net/listings/793) | Starts Jan 10–12, 2027 | Online | Build AI that interacts with the physical world. |
 | [CSAIC Hack-AI-Thon](https://gobatch.net/listings/499) | Jan 11, 2027 | Online | Develop AI/ML solutions for various applications. |
-| [Open Agentic Web Challenge](https://gobatch.net/listings/572) | Jan 11, 2027 | Online | Join the Open Agentic Web Challenge to innovate with AI. |
-| [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://gobatch.net/listings/573) | Jan 12, 2027 | Online | Join the Cloud9 x JetBrains Hackathon to push the limits of technology. |
+| [Open Agentic Web Challenge](https://gobatch.net/listings/572) | Jan 11, 2027 | Online | Participate in the Open Agentic Web Challenge with a prize pool of $10,000. |
+| [Cloud9 x JetBrains: Sky's The Limit Hackathon 2026](https://gobatch.net/listings/573) | Jan 12, 2027 | Online | Participate in the Cloud9 x JetBrains Hackathon with a prize of $25,000. |
 | [12 days of AI](https://gobatch.net/listings/722) | Jan 14, 2027 | Online | Celebrate creativity and innovation with AI. |
 | [Syntax Summit](https://gobatch.net/listings/383) | Jan 14, 2027 | Online | Invent, compile, and inspire. |
-| [Code for Humanity](https://gobatch.net/listings/384) | Jan 15, 2027 | Online | Join the Code for Humanity hackathon to create impactful solutions. |
+| [Code for Humanity](https://gobatch.net/listings/384) | Jan 15, 2027 | Online | Participate in Code for Humanity with no cash prize. |
 | [Frontier Security Hackathon 2027](https://gobatch.net/listings/840) | Starts Jan 15–17, 2027 | Online | 48-hour online hackathon on attacking, defending and securing AI agents. Teams of 1 to 4, ages 18 and over. |
 | [Steel City Codes Healthcare Hackathon](https://gobatch.net/listings/608) | Jan 15, 2027 | Online | Build tech that improves healthcare. |
 | [ContextCon 2027](https://gobatch.net/listings/833) | Jan 17, 2027 | Online | Online AI agent hackathon hosted by HackerEarth. Build agents that share memory and context across eight… |
@@ -227,11 +222,11 @@ Online and in person. [See them on goBatch.net](https://gobatch.net/hackathons).
 | [Women in Data 2026](https://gobatch.net/listings/723) | Jan 23, 2027 | Online | Build impactful AI systems. |
 | [Moss Inference Hackathon Bengaluru 2027](https://gobatch.net/listings/841) | Starts Jan 24, 2027 | Bengaluru, India | Hackathon for building low-latency AI agents, solo or as a duo. The online phase began in December 2026 and… |
 | [DeveloperWeek Hackathon 2027](https://gobatch.net/listings/30) | Starts Jan 25–Feb 11, 2027 | Santa Clara, USA | DeveloperWeek hackathon running online and at the Santa Clara Convention Center alongside DeveloperWeek 2027. |
-| [Twilio Voice AI Hackathon](https://gobatch.net/listings/648) | Jan 25, 2027 | Online | Participate in the Twilio Voice AI Hackathon to create innovative voice applications. |
+| [Twilio Voice AI Hackathon](https://gobatch.net/listings/648) | Jan 25, 2027 | Online | Join the Twilio Voice AI Hackathon for a chance to win $30,000. |
 | [Speed Demon II: Golden Gate Grand Prix](https://gobatch.net/listings/725) | Starts Jan 29–Feb 1, 2027 | Online | Free online hackathon. Teams of 1 to 4 and their coding agents make slow code fast in 26 languages with no… |
 | [Exea Labs All In Hackathon 2027](https://gobatch.net/listings/842) | Starts Jan 30, 2027 | Pleasanton, USA | One-day AI coding tournament where teams of up to three build an autonomous poker bot. About 150 seats;… |
 | [HACKRISE'26](https://gobatch.net/listings/385) | Jan 31, 2027 | Online | Where Ideas Rise, Innovation Begins. |
-| [Build with AI - Pico Space Program](https://gobatch.net/listings/575) | Feb 1, 2027 | Online | Join the PICO Space Program to innovate with AI technologies. |
+| [Build with AI - Pico Space Program](https://gobatch.net/listings/575) | Feb 1, 2027 | Online | Participate in the PICO Space Program with a prize of $66,000. |
 | [Students in AI Build Challenge](https://gobatch.net/listings/724) | Feb 1, 2027 | Online | Build an AI tool that solves a real community issue. |
 | [SunnyHacks Jan 2027](https://gobatch.net/listings/574) | Feb 1, 2027 | Online | Build something that helps people start fresh in 2027. |
 | [AI Genesis Hacks 2027](https://gobatch.net/listings/843) | Feb 3, 2027 | San Jose, USA | One-day in-person hackathon at San Jose State University on February 13, 2027. Open to everyone 18 and over,… |
@@ -240,25 +235,25 @@ Online and in person. [See them on goBatch.net](https://gobatch.net/hackathons).
 | [BurHacks - AI For The Little Things](https://gobatch.net/listings/620) | Feb 12, 2027 | Online | Turn an idea into a working prototype. |
 | [AI for Human Impact: A Global BASIS Hackathon](https://gobatch.net/listings/386) | Feb 13, 2027 | Online | Build AI tools for real challenges in health and education. |
 | [eMerge AI Hackathon 2027](https://gobatch.net/listings/845) | Starts Feb 27, 2027 | Miami, USA | One-day hackathon by Miami AI Hub and eMerge Americas for building a working AI demo with mentors on site.… |
-| [Global AI Hackathon 8](https://gobatch.net/listings/698) | Starts Feb 27–28, 2027 | Stanford, USA | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/699) | Starts Feb 27–28, 2027 | Kelowna, Canada | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/700) | Starts Feb 27–28, 2027 | Austin, USA | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/701) | Starts Feb 27–28, 2027 | Boston, USA | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/702) | Starts Feb 27–28, 2027 | New York, USA | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/703) | Starts Feb 27–28, 2027 | Oxford, UK | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/704) | Starts Feb 27–28, 2027 | Paris, France | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/705) | Starts Feb 27–28, 2027 | Madrid, Spain | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/706) | Starts Feb 27–28, 2027 | Milan, Italy | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/707) | Starts Feb 27–28, 2027 | Zurich, Switzerland | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/708) | Starts Feb 27–28, 2027 | Vienna, Austria | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/709) | Starts Feb 27–28, 2027 | Stockholm, Sweden | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Global AI Hackathon 8](https://gobatch.net/listings/710) | Starts Feb 27–28, 2027 | Yerevan, Armenia | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/698) | Starts Feb 27–28, 2027 | Stanford, USA | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/699) | Starts Feb 27–28, 2027 | Kelowna, Canada | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/700) | Starts Feb 27–28, 2027 | Austin, USA | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/701) | Starts Feb 27–28, 2027 | Boston, USA | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/702) | Starts Feb 27–28, 2027 | New York, USA | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/703) | Starts Feb 27–28, 2027 | Oxford, UK | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/704) | Starts Feb 27–28, 2027 | Paris, France | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/705) | Starts Feb 27–28, 2027 | Madrid, Spain | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/706) | Starts Feb 27–28, 2027 | Milan, Italy | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/707) | Starts Feb 27–28, 2027 | Zurich, Switzerland | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/708) | Starts Feb 27–28, 2027 | Vienna, Austria | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/709) | Starts Feb 27–28, 2027 | Stockholm, Sweden | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Global AI Hackathon 8](https://gobatch.net/listings/710) | Starts Feb 27–28, 2027 | Yerevan, Armenia | Join teams to tackle real challenges in a 24-hour hackathon. |
 | [Global AI Hackathon 8](https://gobatch.net/listings/715) | Starts Feb 27–28, 2027 | Pittsburgh, USA | Join teams to tackle real challenges in 24 hours. |
 | [Global AI Hackathon 8](https://gobatch.net/listings/719) | Starts Feb 27–28, 2027 | Munich, Germany | Join teams to tackle real challenges in 24 hours. |
 | [Global AI Hackathon 8](https://gobatch.net/listings/720) | Starts Feb 27–28, 2027 | Dresden, Germany | Join teams to tackle real challenges in 24 hours. |
 | [Hackathon 8](https://gobatch.net/listings/222) | Starts Feb 27, 2027 | Online | Join Hackathon 8 to build an AI product over a weekend. |
-| [Hackathon 8](https://gobatch.net/listings/307) | Starts Feb 27–28, 2027 | Berlin, Germany | Join the Global AI Hackathon 8 for 24 hours of building and innovation. |
-| [Nebius AI Builder Hackathon](https://gobatch.net/listings/808) | Mar 11, 2027 | Online | Build AI solutions in the Nebius AI Builder Hackathon. |
+| [Hackathon 8](https://gobatch.net/listings/307) | Starts Feb 27–28, 2027 | Berlin, Germany | Join teams to tackle real challenges in a 24-hour hackathon. |
+| [Nebius AI Builder Hackathon](https://gobatch.net/listings/808) | Mar 11, 2027 | Online | Join the Nebius AI Builder Hackathon with a prize pool of $50,000. |
 | [MACHINE AGE](https://gobatch.net/listings/576) | Mar 31, 2027 | Online | 90 days. One global competition. |
 | [KeanUHackThis 2027](https://gobatch.net/listings/577) | Apr 3, 2027 | Online | 24 hours to build something real. |
 | [Knightlytics](https://gobatch.net/listings/578) | Apr 11, 2027 | Online | Build data-driven solutions. |
