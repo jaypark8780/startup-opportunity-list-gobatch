@@ -1,24 +1,22 @@
 # Startup Opportunity List by goBatch.net
 
-Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 201 listed right now.
+Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 199 listed right now.
 
 Last update: Dec 31, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
-| [Accelerators and programs](#accelerators-and-programs) | Accelerators, incubators and founder fellowships | 72 |
+| [Accelerators and programs](#accelerators-and-programs) | Accelerators, incubators and founder fellowships | 71 |
 | [Grants](#grants) | Public and private funding for startups | 36 |
 | [Startup competitions](#startup-competitions) | Pitch contests and startup challenges | 20 |
 | [Hackathons](#hackathons) | Online and in person | 60 |
-| [Conferences](#conferences) | Startup and tech conferences, by event day | 7 |
+| [Conferences](#conferences) | Startup and tech conferences, by event day | 6 |
 | [Exhibitions](#exhibitions) | Trade shows with startup areas, by event day | 2 |
 
 Pick a name to open its page on goBatch.net, with the details and the official link. We collect listings automatically, so confirm the date and rules with the organizer before you apply. To see everything by month, use the [calendar](https://gobatch.net/calendar).
 
 ### Closing this week
 
-- [1st Korea-Jordan Technology Convergence Forum (UJTCF 2027)](https://gobatch.net/listings/847), Dec 30, 2026
-- [Dongjak-gu Cheongseok Startup Support Center](https://gobatch.net/listings/848), Dec 30, 2026
 - [2026 Smart Manufacturing Startup Factory](https://gobatch.net/listings/627), Dec 31, 2026
 - [2026 TIPS Startup Support Plan](https://gobatch.net/listings/512), Dec 31, 2026
 - [2027 Changwon Solo Business Support Center](https://gobatch.net/listings/796), Dec 31, 2026
@@ -55,7 +53,6 @@ Accelerators, incubators and founder fellowships. [See them on goBatch.net](http
 | --- | --- | --- | --- | --- |
 | [K-Startup Grand Challenge Phase 2](https://gobatch.net/listings/417) | Sep 1–Dec 31, 2026 | South Korea | Phase 2 for 40 teams to access legal and market services. | – |
 | [K-Startup Grand Challenge Phase 3](https://gobatch.net/listings/418) | Dec 1, 2026 – Jun 30, 2027 | South Korea | Final phase for 20 teams focusing on scaling. | – |
-| [Dongjak-gu Cheongseok Startup Support Center](https://gobatch.net/listings/848) | Dec 30, 2026 | Seoul, South Korea | Shared office space run by Dongjak-gu for aspiring founders and companies up to 7 years old. Selected teams… | – |
 | [2026 Smart Manufacturing Startup Factory](https://gobatch.net/listings/627) | Dec 31, 2026 | South Korea | Additional recruitment for startups in the Smart Manufacturing Factory. | – |
 | [2027 Changwon Solo Business Support Center](https://gobatch.net/listings/796) | Dec 31, 2026 | Changwon, South Korea | Office space, furniture and free use of training and meeting rooms for prospective founders and tech startups… | – |
 | [Alaska Healthcare Innovation Accelerator 2027](https://gobatch.net/listings/818) | Dec 31, 2026 | Alaska, USA | No-fee program from the Alaska SBDC and partners that helps Alaska's healthcare innovators turn ideas into… | No fee |
@@ -269,7 +266,6 @@ Startup and tech conferences, by event day. [See them on goBatch.net](https://go
 
 | Event | Date | Where | What it is |
 | --- | --- | --- | --- |
-| [1st Korea-Jordan Technology Convergence Forum (UJTCF 2027)](https://gobatch.net/listings/847) | Dec 30, 2026 | Amman, Jordan | Call for Korean startups up to 7 years old in industrial automation, cybersecurity or green energy to join… |
 | [COMEUP 2027 Host Institution](https://gobatch.net/listings/746) | Jan 7, 2027 | South Korea | Call for a host institution, not startups, to run the 2027 Global Startup Festival (COMEUP). Korean public… |
 | [Web Summit Qatar Doha 2027](https://gobatch.net/listings/20) | Jan 31–Feb 3, 2027 | Doha, Qatar | Middle East edition of Web Summit for startups, investors, technology companies, and global ecosystem leaders. |
 | [Hello Tomorrow Japan Summit](https://gobatch.net/listings/270) | Feb 1, 2027 | Tokyo Conference Center, Japan | Compete with local startups and meet investors. |
