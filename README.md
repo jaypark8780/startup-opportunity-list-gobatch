@@ -2,7 +2,7 @@
 
 Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 201 listed right now.
 
-Last update: Dec 30, 2026 (UTC)
+Last update: Dec 31, 2026 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
@@ -44,6 +44,8 @@ Pick a name to open its page on goBatch.net, with the details and the official l
 - [D.CAMP Batch Batch 10](https://gobatch.net/listings/684), Jan 5, 2027
 - [2027 Startup Center](https://gobatch.net/listings/781), Jan 6, 2027
 - [Codeathon '27](https://gobatch.net/listings/695), Jan 6, 2027
+- [Astera Residency Spring 2027](https://gobatch.net/listings/823), Jan 7, 2027
+- [COMEUP 2027 Host Institution](https://gobatch.net/listings/746), Jan 7, 2027
 
 ## Accelerators and programs
 
