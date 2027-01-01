@@ -1,15 +1,15 @@
 # Startup Opportunity List by goBatch.net
 
-Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 200 listed right now.
+Accelerators, grants, competitions, hackathons and conferences for startups around the world, in order of deadline. This is the daily list from [goBatch.net](https://gobatch.net/), with 185 listed right now.
 
 Last update: Jan 1, 2027 (UTC)
 
 | Looking for | What you'll find | Listed |
 | --- | --- | --- |
-| [Accelerators and programs](#accelerators-and-programs) | Accelerators, incubators and founder fellowships | 71 |
-| [Grants](#grants) | Public and private funding for startups | 36 |
-| [Startup competitions](#startup-competitions) | Pitch contests and startup challenges | 20 |
-| [Hackathons](#hackathons) | Online and in person | 61 |
+| [Accelerators and programs](#accelerators-and-programs) | Accelerators, incubators and founder fellowships | 62 |
+| [Grants](#grants) | Public and private funding for startups | 35 |
+| [Startup competitions](#startup-competitions) | Pitch contests and startup challenges | 19 |
+| [Hackathons](#hackathons) | Online and in person | 58 |
 | [Conferences](#conferences) | Startup and tech conferences, by event day | 6 |
 | [Exhibitions](#exhibitions) | Trade shows with startup areas, by event day | 2 |
 
@@ -17,19 +17,6 @@ Pick a name to open its page on goBatch.net, with the details and the official l
 
 ### Closing this week
 
-- [2026 Smart Manufacturing Startup Factory](https://gobatch.net/listings/627), Dec 31, 2026
-- [2026 TIPS Startup Support Plan](https://gobatch.net/listings/512), Dec 31, 2026
-- [2027 Changwon Solo Business Support Center](https://gobatch.net/listings/796), Dec 31, 2026
-- [Alaska Healthcare Innovation Accelerator 2027](https://gobatch.net/listings/818), Dec 31, 2026
-- [Chungbuk National University Global Tech Venture Center](https://gobatch.net/listings/660), Dec 31, 2026
-- [CSAI RESEARCH \| WINTER 26](https://gobatch.net/listings/714), Dec 31, 2026
-- [HackTheFashion Global'26](https://gobatch.net/listings/694), Dec 31, 2026
-- [Halla University Startup Incubator, December 2026 Intake](https://gobatch.net/listings/650), Dec 31, 2026
-- [KDN Ium Valley Startup Space](https://gobatch.net/listings/749), Dec 31, 2026
-- [Primer Batch 30](https://gobatch.net/listings/794), Dec 31, 2026
-- [Seoul Startup Growth Center 2027](https://gobatch.net/listings/769), Dec 31, 2026
-- [The Bridge Residency Winter 2027](https://gobatch.net/listings/819), Dec 31, 2026
-- [Zyrelyx Global AI Hackathon](https://gobatch.net/listings/606), Dec 31, 2026
 - [US Women in Tech Accelerator 2027](https://gobatch.net/listings/762), Jan 1, 2027
 - [Young Entrepreneur Summit (YES) Startup Competition 2027](https://gobatch.net/listings/408), Jan 1, 2027
 - [2027 Startup Innovation Space](https://gobatch.net/listings/775), Jan 3, 2027
@@ -52,16 +39,7 @@ Accelerators, incubators and founder fellowships. [See them on goBatch.net](http
 
 | Program | Apply by | Where | What it is | Terms |
 | --- | --- | --- | --- | --- |
-| [K-Startup Grand Challenge Phase 2](https://gobatch.net/listings/417) | Sep 1–Dec 31, 2026 | South Korea | Phase 2 for 40 teams to access legal and market services. | – |
 | [K-Startup Grand Challenge Phase 3](https://gobatch.net/listings/418) | Dec 1, 2026 – Jun 30, 2027 | South Korea | Final phase for 20 teams focusing on scaling. | – |
-| [2026 Smart Manufacturing Startup Factory](https://gobatch.net/listings/627) | Dec 31, 2026 | South Korea | Additional recruitment for startups in the Smart Manufacturing Factory. | – |
-| [2027 Changwon Solo Business Support Center](https://gobatch.net/listings/796) | Dec 31, 2026 | Changwon, South Korea | Office space, furniture and free use of training and meeting rooms for prospective founders and tech startups… | – |
-| [Alaska Healthcare Innovation Accelerator 2027](https://gobatch.net/listings/818) | Dec 31, 2026 | Alaska, USA | No-fee program from the Alaska SBDC and partners that helps Alaska's healthcare innovators turn ideas into… | No fee |
-| [Chungbuk National University Global Tech Venture Center](https://gobatch.net/listings/660) | Dec 31, 2026 | Cheongju, South Korea | Incubator space, mentoring and access to university business support for startups up to 7 years old and… | – |
-| [Halla University Startup Incubator, December 2026 Intake](https://gobatch.net/listings/650) | Dec 31, 2026 | Wonju, South Korea | Office space, mentoring, training and commercialization support for prospective founders and startups under 7… | – |
-| [KDN Ium Valley Startup Space](https://gobatch.net/listings/749) | Dec 31, 2026 | Seoul, South Korea | Private offices for up to 4 years at KEPCO KDN's Seoul office. Open to small businesses including social… | Free rent for startups and ventures; 30% off for social enterprises |
-| [Primer Batch 30](https://gobatch.net/listings/794) | Dec 31, 2026 | Seoul, South Korea | Korea's longest-running seed accelerator (PrimerClub). Batch 30 recruits founders and idea-stage teams… | KRW 100M at KRW 1B post-money (Track 1); creator track negotiated individually |
-| [Seoul Startup Growth Center 2027](https://gobatch.net/listings/769) | Dec 31, 2026 | Seoul, South Korea | Technology support, acceleration and global expansion programs for tech startups under 7 years old. Faculty… | – |
 | [US Women in Tech Accelerator 2027](https://gobatch.net/listings/762) | Jan 1, 2027 | Online | Supporting women founders developing solutions for economic mobility. | – |
 | [2027 Startup Town (STARTUPTOWN) 3rd Recruitment](https://gobatch.net/listings/800) | Jan 3, 2027 | South Korea | Recruitment for the 3rd cohort of Startup Town. | – |
 | [Entrepreneurs First Bangalore Winter 2027](https://gobatch.net/listings/822) | Jan 4, 2027 | Bangalore, India | Full-time, in-person program for individuals who want to start a company, with or without a cofounder or… | – |
@@ -130,7 +108,6 @@ Public and private funding for startups. [See them on goBatch.net](https://gobat
 
 | Name | Apply by | Where | What it is |
 | --- | --- | --- | --- |
-| [2026 TIPS Startup Support Plan](https://gobatch.net/listings/512) | Dec 31, 2026 | South Korea | TIPS R&D support for startups with investment and a recommendation from a TIPS operator, plus Deep Tech TIPS… |
 | [2027 Startup Innovation Space](https://gobatch.net/listings/775) | Jan 3, 2027 | South Korea | Recruitment for new startups in the innovation space. |
 | [2027 Manufacturing Startup Activation Support Project](https://gobatch.net/listings/799) | Jan 13, 2027 | South Korea | Support for manufacturing startups. |
 | [2027 Everyone's Startup Project](https://gobatch.net/listings/846) | Jan 14, 2027 | South Korea | Call for mentoring institutions, not individual startups. Public bodies, universities and private… |
@@ -173,7 +150,6 @@ Pitch contests and startup challenges. [See them on goBatch.net](https://gobatch
 
 | Name | Apply by | Where | What it is |
 | --- | --- | --- | --- |
-| [ESA Φ-lab Grand Marathon](https://gobatch.net/listings/645) | Dec 31, 2026 | Online | A competition for startups focusing on space technology and innovation. |
 | [Young Entrepreneur Summit (YES) Startup Competition 2027](https://gobatch.net/listings/408) | Jan 1, 2027 | Bremen, Germany | Global student startup competition at Constructor University in Bremen. Applications close 1 January 2027;… |
 | [Hello Tomorrow Challenge](https://gobatch.net/listings/268) | Jan 4, 2027 | Online | A global competition for deep tech startups to gain visibility and funding. |
 | [MIT Climate & Energy Prize 2026-2027](https://gobatch.net/listings/821) | Jan 4, 2027 | Boston, USA | Competition for student-led climate and energy startups from around the world, with mentoring from industry… |
@@ -201,9 +177,6 @@ Online and in person. [See them on goBatch.net](https://gobatch.net/hackathons).
 | Name | Apply by | Where | What it is |
 | --- | --- | --- | --- |
 | [Ultimate AI Game Hackathon](https://gobatch.net/listings/640) | Nov 27, 2026 – Jan 31, 2027 | Online | Build your own game inspired by GTA VI. |
-| [CSAI RESEARCH \| WINTER 26](https://gobatch.net/listings/714) | Dec 31, 2026 | Online | Develop professional-grade academic research. |
-| [HackTheFashion Global'26](https://gobatch.net/listings/694) | Dec 31, 2026 | Online | Build what fashion needs next. |
-| [Zyrelyx Global AI Hackathon](https://gobatch.net/listings/606) | Dec 31, 2026 | Online | Join the Zyrelyx Global AI Hackathon with a prize of $14,375. |
 | [Codeathon '27](https://gobatch.net/listings/695) | Jan 6, 2027 | Online | Ideas are sparks. Innovation is the fire. |
 | [AI in Finance: Investing & Financial Decisions](https://gobatch.net/listings/696) | Jan 10, 2027 | Online | Build AI for smarter financial decisions. |
 | [checkpoint 1 — games for good](https://gobatch.net/listings/382) | Jan 10, 2027 | Online | Build games that do good in the world. |
